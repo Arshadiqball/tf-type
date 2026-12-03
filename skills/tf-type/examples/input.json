@@ -1,0 +1,9 @@
+{
+  "schema": [
+    "aws_s3_bucket",
+    "aws_iam_role"
+  ],
+  "used": [
+    "aws_s3_bucket"
+  ]
+}
